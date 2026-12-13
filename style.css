@@ -24,7 +24,6 @@ html, body {
     min-width: 300px;
     max-width: 100%;
     overflow-y: visible;
-    scrollbar-width: none;
 
     margin: 0;
 
@@ -240,7 +239,6 @@ header > button {
 
     overflow-x: auto;
 
-    scrollbar-width: none;
 }
 
 .list__item {

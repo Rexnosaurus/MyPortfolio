@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <a href="https://www.rw-designer.com/cursor-set/all-pokemon"></a>
     <script src="script.js" defer></script>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
@@ -17,13 +16,13 @@
         <h1 class="header__title">My Portfolio</h1>
         <nav class="header__nav">
             <a class="header__nav-link" href="#aboutme_section">About Me</a>
-            <a class="header__nav-link" href="#activites_section">Activities</a>
+            <a class="header__nav-link" href="#activities_section">Activities</a>
             <a class="header__nav-link" href="#assignments_section">Assignment</a>
             <a class="header__nav-link" href="#exams_section">Exams</a>
             <a class="header__nav-link" href="#quizzes_section">Quizzes</a>
         </nav>
         <div class="header__actions">
-            <button onclick="toggleMuted()" class="button__mute" id="muteBtn">
+            <button class="button__mute" id="muteBtn">
                 <ion-icon name="volume-mute-outline" id="muteIcon"></ion-icon>
             </button>
         </div>
@@ -45,11 +44,9 @@
                                     name="logo-instagram"></ion-icon></a>
                             <a class="about__link" href="https://discord.com/users/623197186049441824"><ion-icon
                                     name="logo-discord"></ion-icon></a>
-
                         </div>
                     </div>
-                    <!-- https://stackoverflow.com/questions/18813299/changing-image-on-hover-with-css-html  (future implementation)-->
-                    <img class="hero-img" src="assets/images/ME.jpg">
+                    <img class="hero-img" src="assets/images/ME.jpg" alt="Rexie Pimentel">
                 </div>
             </section>
             <hr>
@@ -77,54 +74,54 @@
                     <h2 class="list__title">Quizzes</h2>
                     <div class="list__items">
                         <div class="list__item">
-                            <img src="assets/images/quizzes/Quiz1/download.jpg" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/Quiz1/download.jpg"
+                                class="list__item-image list__item-image--zoomable" alt="Quiz #1"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Quiz #1</h3>
                                 <p class="list__item-description">8-25-26 | 13/20</p>
                             </div>
                         </div>
                         <div class="list__item">
-                            <img src="assets/images/quizzes/Quiz2/Quiz2.png" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/Quiz2/Quiz2.png"
+                                class="list__item-image list__item-image--zoomable" alt="Quiz #2"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Quiz #2</h3>
                                 <p class="list__item-description">10-12-26 | 19/20</p>
                             </div>
                         </div>
                         <div class="list__item">
-                            <img src="assets/images/quizzes/Quiz3/Quiz3.png" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/Quiz3/Quiz3.png"
+                                class="list__item-image list__item-image--zoomable" alt="Quiz #3"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Quiz #3</h3>
                                 <p class="list__item-description">10-12-26 | 15/20</p>
                             </div>
                         </div>
                         <div class="list__item">
-                            <img src="assets/images/quizzes/LongQuiz1/LongQuiz1.png" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/LongQuiz1/LongQuiz1.png"
+                                class="list__item-image list__item-image--zoomable" alt="Long Quiz #1"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Long Quiz #1</h3>
                                 <p class="list__item-description">10-12-26 | 43/45</p>
                             </div>
                         </div>
                         <div class="list__item">
-                            <img src="assets/images/quizzes/Quiz4/Quiz4.png" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/Quiz4/Quiz4.png"
+                                class="list__item-image list__item-image--zoomable" alt="Quiz #4"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Quiz #4</h3>
                                 <p class="list__item-description">11-30-26 | 16/20</p>
                             </div>
                         </div>
                         <div class="list__item">
-                            <img src="assets/images/quizzes/Quiz5/Quiz5.png" data-set="quiz1"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                            <img src="assets/images/quizzes/Quiz5/Quiz5.png"
+                                class="list__item-image list__item-image--zoomable" alt="Quiz #5"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Quiz #5</h3>
                                 <p class="list__item-description">11-30-26 | 19/20</p>
@@ -138,11 +135,21 @@
                     <div class="list__items">
                         <div class="list__item">
                             <img src="assets/images/exam/midterm/midterm.jpg"
-                                class="list__item-image list__item-image--zoomable" alt="Quiz 1 Front"
-                                onclick="openModal(this.src)">
+                                class="list__item-image list__item-image--zoomable" alt="Midterms Exam"
+                                onclick="openModal(this)">
                             <div class="list__info">
                                 <h3 class="list__item-title">Midterms Exam</h3>
                                 <p class="list__item-description">10-06-26 | 65/70</p>
+                            </div>
+                        </div>
+                        <div class="list__item">
+                            <img src="assets/images/exam/finals/FinalExam.jpg"
+                                data-pages="assets/images/exam/finals/FinalExam1.jpg"
+                                class="list__item-image list__item-image--zoomable" alt="Finals Exam"
+                                onclick="openModal(this)">
+                            <div class="list__info">
+                                <h3 class="list__item-title">Finals Project/Exam</h3>
+                                <p class="list__item-description">12-11-26 | 98/100</p>
                             </div>
                         </div>
                     </div>
@@ -154,13 +161,16 @@
     <audio src="assets/audio/Lavender_Town_Original_Japanese_Version_KLICKAUD.mp3" autoplay loop id="bgMusic"
         muted></audio>
 
-    <!-- https://www.w3schools.com/howto/howto_css_modal_images.asp -->
     <div id="imgModal" class="modal" onclick="closeModal()">
-        <span class="modal__prev-page" onclick="event.stopPropagation(); prevImage()">&lt;</span>
         <span class="modal__close">&times;</span>
-        <img class="modal__content" id="expandedImg">
-        <div id="imgModalCaption" class="modal__caption"></div>
-        <span class="modal__next-page" onclick="event.stopPropagation(); nextImage()">&gt;</span>
+        <span class="modal__prev-page modal__nav--hidden" id="modalPrev"
+            onclick="event.stopPropagation(); prevImage()">&lt;</span>
+        <figure class="modal__figure" onclick="event.stopPropagation()">
+            <img class="modal__content" id="expandedImg" alt="">
+            <figcaption id="imgModalCaption" class="modal__caption"></figcaption>
+        </figure>
+        <span class="modal__next-page modal__nav--hidden" id="modalNext"
+            onclick="event.stopPropagation(); nextImage()">&gt;</span>
     </div>
 </body>
 

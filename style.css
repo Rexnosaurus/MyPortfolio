@@ -209,6 +209,7 @@ header > button {
     display: flex;
     flex-direction: column;
 
+    /* scrolling is handled by .list__items only (no nested scrollers) */
     min-width: 0;
 }
 
@@ -237,14 +238,15 @@ header > button {
 
     gap: 16px;
 
-    overflow-x: scroll;
+    overflow-x: scroll;       /* always show the scrollbar */
     overflow-y: hidden;
-    padding-bottom: 16px;
+    padding-bottom: 16px;     /* room so the bar isn't clipped */
 
-    scrollbar-width: auto;
+    scrollbar-width: auto;    /* Firefox */
     scrollbar-color: var(--accent-color) var(--secondary-color);
 }
 
+/* Chrome / Edge / Safari */
 .list__items::-webkit-scrollbar {
     height: 12px;
 }
@@ -262,22 +264,22 @@ header > button {
 .list__item {
     display: flex;
     flex-direction: column;
-    flex: 0 0 auto;
+    flex: 0 0 auto;           /* never shrink */
     overflow: hidden;
     white-space: nowrap;  
 }
 
 .list__item-image {
     height: 210px;
-    width: auto;
-    max-width: none;
-    object-fit: contain;
+    width: auto;              /* keep aspect ratio */
+    max-width: none;          /* don't squeeze the width */
+    object-fit: contain;      /* safety net against distortion */
 }
 
 .list__item-image--zoomable {
     cursor: pointer;
     transition: transform 0.3s ease, opacity 0.3s ease;
-    max-width: none;
+    max-width: none;          /* removed min(300px, 80vw) cap that caused stretching */
 }
 
 .list__item-image--zoomable:hover {
@@ -311,25 +313,56 @@ header > button {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(0, 0, 0, 0.85);
     justify-content: center;
     align-items: center;
     padding: 16px;
     gap: 16px;
 }
 
+.modal__figure {
+    margin: 0;
+    min-width: 0;
+    max-width: calc(100% - 120px);
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.modal__content {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100vh - 110px);
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.modal__caption {
+    color: var(--text-color);
+    font-size: 20px;
+    text-align: center;
+}
+
 .modal__prev-page, .modal__next-page {
-    transform: translateY(-50%);
+    flex: 0 0 auto;
     color: #fff;
     font-size: 40px;
     font-weight: bold;
     cursor: pointer;
-    padding: 8px;
+    padding: 8px 12px;
+    user-select: none;
 }
-.modal__content {
-    max-width: 90%;
-    max-height: 90%;
-    border-radius: 4px;
+
+.modal__prev-page:hover, .modal__next-page:hover, .modal__close:hover {
+    color: var(--accent-color);
+}
+
+.modal__nav--hidden {
+    visibility: hidden;
 }
 
 .modal__close {
@@ -341,6 +374,27 @@ header > button {
     font-weight: bold;
     cursor: pointer;
     padding: 8px;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        gap: 4px;
+        padding: 8px;
+    }
+
+    .modal__figure {
+        max-width: calc(100% - 72px);
+    }
+
+    .modal__prev-page, .modal__next-page {
+        font-size: 28px;
+        padding: 4px 6px;
+    }
+
+    .modal__close {
+        top: 8px;
+        right: 12px;
+    }
 }
 
 
